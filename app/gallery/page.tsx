@@ -1,0 +1,3 @@
+import type {Metadata} from "next";import {Container,PageHero} from "@/components/ui";import {GalleryGrid} from "@/components/gallery-grid";
+export const metadata:Metadata={title:"Clinic Gallery",description:"Explore Chinar Dental Care's modern clinic environment, equipment and patient-focused care."};
+export default function Gallery(){return <><PageHero eyebrow="Clinic gallery" title="A closer look at where care happens" copy="Explore our welcoming environment, modern dental setup and commitment to cleanliness. Select any image for a closer view."/><section className="section"><Container><GalleryGrid/></Container></section></>}

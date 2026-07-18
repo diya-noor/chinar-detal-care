@@ -1,0 +1,2 @@
+import Image from "next/image";
+export function Logo({light=false}:{light?:boolean}){return <div className="flex items-center gap-2.5"><Image src="/logo.svg" width={44} height={44} alt="Chinar Dental Care tooth and pine logo" priority/><div className="leading-tight"><div className={`font-heading text-[15px] font-bold tracking-[.08em] ${light?"text-white":"text-primary"}`}>CHINAR</div><div className={`text-[10px] font-semibold tracking-[.16em] ${light?"text-white/70":"text-body"}`}>DENTAL CARE</div></div></div>}

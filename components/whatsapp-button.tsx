@@ -1,0 +1,2 @@
+import {MessageCircle} from "lucide-react";import {defaultMessage,whatsapp} from "@/lib/data";
+export function WhatsAppButton(){return <a href={`${whatsapp}?text=${encodeURIComponent(defaultMessage)}`} target="_blank" rel="noreferrer" aria-label="Book on WhatsApp" className="fixed bottom-5 right-5 z-40 grid h-14 w-14 place-items-center rounded-full bg-[#25D366] text-white shadow-xl transition hover:scale-105 after:absolute after:inset-0 after:animate-ping after:rounded-full after:bg-[#25D366]/30 after:content-['']"><MessageCircle className="relative z-10 h-7 w-7"/></a>}

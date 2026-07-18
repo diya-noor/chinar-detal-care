@@ -1,0 +1,2 @@
+import type { Config } from "tailwindcss";
+export default {content:["./app/**/*.{js,ts,jsx,tsx,mdx}","./components/**/*.{js,ts,jsx,tsx,mdx}"],theme:{extend:{colors:{primary:"#0E6E6E",blue:"#2E86AB",mint:"#7FD8C4",trust:"#4CAF7D",ink:"#1B2A2E",body:"#56666B",line:"#E3EEF0",mist:"#F4F9FA"},fontFamily:{sans:["var(--font-inter)"],heading:["var(--font-poppins)"]},boxShadow:{soft:"0 10px 30px rgba(14,110,110,.08)",lift:"0 18px 45px rgba(14,110,110,.14)"},backgroundImage:{brand:"linear-gradient(135deg,#0E6E6E 0%,#2E86AB 100%)"}}},plugins:[]} satisfies Config;
